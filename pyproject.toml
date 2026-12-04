@@ -1,7 +1,7 @@
 [project]
 name = "glab-927-2-1"
 version = "0.1.0"
-description = "Add your description here"
+description = "Business text analysis using NLTK for named entity recognition and part-of-speech tagging."
 readme = "README.md"
 authors = [
     { name = "Rumana Hassin", email = "311945819+rumanahassin@users.noreply.github.com" }

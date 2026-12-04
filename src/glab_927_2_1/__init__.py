@@ -1,2 +1,1 @@
-def main() -> None:
-    print("Hello from glab-927-2-1!")
+from .Rumana_Hassin_GLAB_927_2_1 import main

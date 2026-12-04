@@ -1,3 +1,4 @@
+
 # GLAB 927.2.1 — Text Analysis Using NLP Techniques
 
 ## Project Overview
@@ -29,6 +30,7 @@ Using NLTK, the program identifies named entities such as:
 - Omega
 - New York
 - San Francisco
+- CEO of Acme Corp
 - Jane Doe
 
 The program extracts and displays the named entities identified by NLTK.
@@ -84,35 +86,84 @@ Corp: NNP
 highlighted: VBD
 ```
 
+## Project Structure
+
+```text
+Rumana_Hassin_GLAB_927_2_1/
+├── src/
+│   └── glab_927_2_1/
+│       ├── __init__.py
+│       └── Rumana_Hassin_GLAB_927_2_1.py
+├── .gitignore
+├── .python-version
+├── pyproject.toml
+├── README.md
+└── uv.lock
+```
+
+The NLP analysis is organized within a main() function, allowing the program to run independently or through the configured application entry point without duplicating code.
+
 ## How to Run the Project
 
-**Prerequisites:** Python 3.13 and uv installed.
+**Prerequisites:** Python 3.13, Git, and uv installed.
 
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/rumanahassin/GLAB_927_2_1.git
+git clone https://github.com/rumanahassin/Rumana_Hassin_GLAB_927_2_1.git
 ```
 
 2. Navigate into the project:
 
 ```bash
-cd GLAB_927_2_1
+cd Rumana_Hassin_GLAB_927_2_1
 ```
 
 3. Install the project dependencies:
 
 ```bash
-uv sync
+uv sync --locked
 ```
 
-4. Run the Python program:
+4. Run the Python program using either of the following methods.
+
+### Method 1: Direct Python Execution
 
 ```bash
-uv run python src/glab_927_2_1/business_text_analysis.py
+uv run python src/glab_927_2_1/Rumana_Hassin_GLAB_927_2_1.py
 ```
 
-The program downloads the required NLTK language resources when executed and displays the results for all three tasks.
+### Method 2: Application Entry Point
+
+```bash
+uv run glab-927-2-1
+```
+
+Both methods execute the same NLP analysis and display the results for all three tasks.
+
+The program downloads the required NLTK language resources when executed. An internet connection may be required when downloading these resources for the first time.
+
+## Troubleshooting
+
+If Windows encounters a hardlink error during dependency installation, use copy mode:
+
+```bash
+uv sync --locked --link-mode=copy
+```
+
+The program can also be executed using copy mode:
+
+```bash
+uv run --link-mode=copy python src/glab_927_2_1/Rumana_Hassin_GLAB_927_2_1.py
+```
+
+Or through the application entry point:
+
+```bash
+uv run --link-mode=copy glab-927-2-1
+```
+
+If the project is moved to another directory, the virtual environment may need to be recreated because it can contain references to its original location.
 
 ## Key Learning Outcomes
 
@@ -124,6 +175,9 @@ Through this project, I learned how to:
 - Extract and classify people, organizations, and locations.
 - Interpret NLP results and recognize model limitations.
 - Manage Python dependencies using uv.
+- Structure a Python program using a main() function.
+- Configure and test an application entry point.
+- Troubleshoot Python virtual environment and dependency installation issues.
 - Use Git and GitHub for version control.
 
 ## Observations and Limitations
@@ -142,4 +196,4 @@ Per Scholas — AI Training Program
 
 ## Repository
 
-https://github.com/rumanahassin/GLAB_927_2_1
+https://github.com/rumanahassin/Rumana_Hassin_GLAB_927_2_1
